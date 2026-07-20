@@ -20,7 +20,7 @@ const profileData = {
     { label: "Google Scholar", url: "" },
     { label: "ORCID", url: "" },
     { label: "Semantic Scholar", url: "" },
-    { label: "CV", url: "" }
+    { label: "CV", url: "" },
   ],
 
   researchInterests: [
@@ -28,18 +28,17 @@ const profileData = {
     "Depth & 3D Perception",
     "Multimodal Sensing",
     "Visual–Inertial Systems",
-    "Embodied Intelligence"
   ],
 
   news: [
     {
       date: "[2026-07]",
-      text: "Academic homepage launched. Publications and research updates will be added here."
+      text: "Academic homepage launched. Publications and research updates will be added here.",
     },
     {
       date: "[Ongoing]",
-      text: "Exploring learning-based depth perception and multimodal visual sensing."
-    }
+      text: "Exploring learning-based depth perception and multimodal visual sensing.",
+    },
   ],
 
   publications: [
@@ -63,41 +62,50 @@ const profileData = {
   projects: [
     {
       title: "Depth Completion Research Code",
-      description: "Experimental training and evaluation code for learning-based depth completion.",
+      description:
+        "Experimental training and evaluation code for learning-based depth completion.",
       meta: "Computer Vision · Depth Perception",
       image: "",
       links: [
-        { label: "Code", url: "https://github.com/Wangzhiyi1212/dev1DC" }
-      ]
+        { label: "Code", url: "https://github.com/Wangzhiyi1212/dev1DC" },
+      ],
     },
     {
       title: "Wikidata Film KGQA",
-      description: "A film-domain knowledge-graph question answering project based on Wikidata entities and relations.",
+      description:
+        "A film-domain knowledge-graph question answering project based on Wikidata entities and relations.",
       meta: "Knowledge Graph · Natural Language Processing",
       image: "",
       links: [
-        { label: "Code", url: "https://github.com/Wangzhiyi1212/Wikidata-kgqa-film" }
-      ]
+        {
+          label: "Code",
+          url: "https://github.com/Wangzhiyi1212/Wikidata-kgqa-film",
+        },
+      ],
     },
     {
       title: "Research Code and Technical Exploration",
-      description: "Open-source experiments and implementations related to event-based vision, visual–inertial odometry, and multimodal perception.",
+      description:
+        "Open-source experiments and implementations related to event-based vision, visual–inertial odometry, and multimodal perception.",
       meta: "Research Repository Collection",
       image: "",
       links: [
-        { label: "Repositories", url: "https://github.com/Wangzhiyi1212?tab=repositories" }
-      ]
-    }
+        {
+          label: "Repositories",
+          url: "https://github.com/Wangzhiyi1212?tab=repositories",
+        },
+      ],
+    },
   ],
 
   education: [
     {
-      date: "[YEAR - now]",
-      text: "Degree or program, YOUR DEPARTMENT / LAB, YOUR CURRENT INSTITUTION."
-    }
+      date: "[2025 – Present]",
+      text: "Ph.D. Student, Huazhong University of Science and Technology (HUST).",
+    },
   ],
 
   experience: [],
 
-  awards: []
+  awards: [],
 };
