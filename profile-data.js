@@ -5,15 +5,14 @@
 
 const profileData = {
   name: "Zhiyi Wang",
-  chineseName: "",
-  affiliation: "YOUR CURRENT INSTITUTION",
-  department: "YOUR DEPARTMENT / LAB",
-  email: "your.email@institution.edu",
+  chineseName: "王之义",
+  affiliation: "HUST",
+  department: "Mc-Lab",
+  email: "zhiyiwang@hust.edu.cn",
   photo: "assets/profile-placeholder.svg",
 
   bio: [
-    "I am currently affiliated with YOUR CURRENT INSTITUTION. My research interests lie in computer vision, 3D perception, and multimodal sensing for intelligent systems.",
-    "I am interested in reliable and reproducible learning-based perception, particularly depth estimation, geometric understanding, and the fusion of visual and inertial signals."
+    "My research interests lie in computer vision, 3D perception, and multimodal sensing for intelligent systems.",
   ],
 
   links: [
