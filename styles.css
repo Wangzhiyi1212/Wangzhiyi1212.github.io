@@ -1,0 +1,314 @@
+:root {
+  --background: #ffffff;
+  --text: #1b1b1b;
+  --muted: #5b5b5b;
+  --link: #2f6fba;
+  --link-hover: #174f90;
+  --border: #e7e7e7;
+  --row: #fafafa;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--background);
+  font-family: Georgia, "Times New Roman", Times, serif;
+  font-size: 15px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+.page {
+  width: min(880px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 42px 0 74px;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:hover,
+a:focus-visible {
+  color: var(--link-hover);
+  text-decoration: underline;
+}
+
+.profile-header::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.profile-photo {
+  float: right;
+  width: 22%;
+  max-width: 180px;
+  height: auto;
+  aspect-ratio: 4 / 5;
+  object-fit: cover;
+  margin: 5px 0 16px 28px;
+  border: 1px solid var(--border);
+  border-radius: 7px;
+}
+
+.name {
+  margin: 0 0 10px;
+  font-size: 32px;
+  line-height: 1.25;
+  font-weight: 500;
+  letter-spacing: -0.2px;
+}
+
+.bio p {
+  margin: 0 0 12px;
+}
+
+.email-line {
+  margin: 0 0 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.profile-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 14px;
+  margin: 10px 0 0;
+  font-size: 14px;
+}
+
+.profile-links a::before {
+  content: "[";
+  color: var(--muted);
+}
+
+.profile-links a::after {
+  content: "]";
+  color: var(--muted);
+}
+
+section {
+  margin-top: 34px;
+}
+
+.section-title {
+  margin: 0 0 13px;
+  font-size: 18px;
+  line-height: 1.35;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+}
+
+.inline-list {
+  margin: 0;
+}
+
+.news-table,
+.detail-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.news-table tr:nth-child(even) {
+  background: var(--row);
+}
+
+.news-table th,
+.detail-table th {
+  width: 136px;
+  padding: 6px 12px 6px 7px;
+  color: var(--muted);
+  font-weight: 400;
+  text-align: left;
+  vertical-align: top;
+  white-space: nowrap;
+}
+
+.detail-table th {
+  width: 170px;
+  padding-left: 0;
+}
+
+.news-table td,
+.detail-table td {
+  padding: 6px 7px;
+  vertical-align: top;
+}
+
+.detail-table td {
+  padding-right: 0;
+}
+
+.entry {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 13px 0 15px;
+}
+
+.entry + .entry {
+  border-top: 1px solid var(--border);
+}
+
+.entry-image {
+  flex: 0 0 30%;
+  max-width: 30%;
+}
+
+.entry-image img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+
+.entry-body {
+  min-width: 0;
+  flex: 1;
+}
+
+.entry-title {
+  margin: 0 0 4px;
+  font-size: 16px;
+  line-height: 1.45;
+  font-weight: 600;
+}
+
+.entry-meta,
+.entry-description {
+  margin: 0 0 5px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.entry-venue {
+  margin: 0 0 7px;
+  font-size: 14px;
+  font-style: italic;
+}
+
+.entry-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.entry-links a {
+  display: inline-block;
+  padding: 1px 9px;
+  color: var(--muted);
+  background: #fff;
+  border: 1px solid #cccccc;
+  border-radius: 4px;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.entry-links a:hover,
+.entry-links a:focus-visible {
+  color: var(--link);
+  border-color: var(--link);
+  text-decoration: none;
+}
+
+.empty-state {
+  margin: 0;
+  padding: 2px 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.plain-list {
+  margin: 0;
+  padding-left: 21px;
+}
+
+.plain-list li {
+  margin-bottom: 4px;
+}
+
+footer {
+  margin-top: 48px;
+  padding-top: 17px;
+  border-top: 1px solid var(--border);
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.footer-separator {
+  margin: 0 7px;
+}
+
+.noscript {
+  width: min(880px, calc(100% - 40px));
+  margin: 0 auto 40px;
+  color: #a00000;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 620px) {
+  .page {
+    width: min(100% - 30px, 880px);
+    padding-top: 26px;
+  }
+
+  .profile-photo {
+    float: none;
+    width: 42%;
+    max-width: 160px;
+    margin: 0 auto 18px;
+  }
+
+  .name {
+    font-size: 27px;
+    text-align: center;
+  }
+
+  .profile-links {
+    justify-content: center;
+  }
+
+  .entry {
+    display: block;
+  }
+
+  .entry-image {
+    max-width: 100%;
+    margin-bottom: 12px;
+  }
+
+  .news-table th,
+  .detail-table th {
+    width: auto;
+    white-space: normal;
+  }
+}
+
+@media print {
+  .page {
+    width: 100%;
+    padding: 0;
+  }
+
+  a {
+    color: inherit;
+  }
+}
